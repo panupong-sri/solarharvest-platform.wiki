@@ -1,0 +1,1 @@
+[Open SolarHarvest](https://solarharvest-platform.vercel.app) · [Code](https://github.com/panupong-sri/solarharvest-platform) · [Data sources](https://solarharvest-platform.vercel.app/#sources) · MIT License
